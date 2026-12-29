@@ -1,0 +1,8 @@
+# signing key: never commit
+*.jks
+*.keystore
+# original downloads (one file is over GitHub's 100 MB limit)
+source-download/
+# built by build.sh
+*.apk
+.DS_Store

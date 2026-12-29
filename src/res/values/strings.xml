@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Castle Home</string>
+    <!-- the HDMI port the PlayStation is on (same as the PS3 home's) -->
+    <string name="ps5_input" translatable="false">com.mediatek.tvinput/.hdmi.HDMIInputService/HW5</string>
+</resources>
